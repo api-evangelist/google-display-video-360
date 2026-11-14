@@ -1,0 +1,674 @@
+aid: google-display-video-360
+
+name: Google Display & Video 360
+
+description: Display & Video 360 is Google's enterprise demand-side platform for programmatic
+  media buying, sold through Google Marketing Platform. Its API automates the whole buying
+  structure — partners and advertisers, campaigns, insertion orders, line items, ad groups and
+  ads, creatives and ad assets, first-party and Customer Match audiences, guaranteed orders and
+  inventory sources, and the assigned targeting options that decide what a line item actually
+  buys — plus Structured Data File bulk export and import. One REST surface at
+  displayvideo.googleapis.com, version v4, 179 operations across 16 resource families,
+  described by a first-party Google API Discovery Document. Google OAuth 2.0 only; there is no
+  API key, and an access token is not sufficient on its own — the calling Google Account must
+  also hold a Display & Video 360 user profile with permission on the partner or advertiser
+  being addressed.
+
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+
+accessModel:
+  pricing: enterprise
+  onboarding: sales
+  trial: false
+  try_now: false
+  public: false
+  label: Enterprise · Contact sales
+  confidence: high
+  source:
+  - plans
+  - authentication
+  generated: '2026-08-13'
+  method: searched
+  note: Corrected 2026-08-13 from a derived "freemium / self-serve" reading. Display & Video 360
+    publishes no plans, no free tier, no trial and no self-serve signup; it is sold through
+    Google sales or a Google Marketing Platform reseller. See
+    plans/google-display-video-360-plans-pricing.yml.
+
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/google-display-video-360.png
+
+url: https://raw.githubusercontent.com/api-evangelist/google-display-video-360/refs/heads/main/apis.yml
+
+created: '2026-03-13'
+
+modified: '2026-11-12'
+
+specificationVersion: '0.23'
+
+type: Index
+
+tags:
+- Campaign Management
+- Display Ads
+- DV360
+- Programmatic Advertising
+- Targeting
+- Video Ads
+- Advertising
+- AdTech
+- DSP
+- Media Buying
+- Audiences
+- Google Marketing Platform
+
+tags_raw:
+- Campaign Management
+- Display Ads
+- DV360
+- Programmatic Advertising
+- Targeting
+- Video Ads
+- Advertising
+- AdTech
+- Demand Side Platform
+- Media Buying
+- Audiences
+- Google Marketing Platform
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
+common:
+- type: Spectral
+  url: rules/google-display-video-360-rules.yml
+- type: Spectral
+  url: rules/google-display-video-360-jsonschema-spectral-rules.yml
+- type: JSONLD
+  url: json-ld/google-display-video-360-context.jsonld
+- type: Vocabulary
+  url: vocabulary/google-display-video-360-vocabulary.yml
+- type: Hosts
+  url: hosts/google-display-video-360-hosts.yml
+- type: IntegrationEdges
+  url: integrations/google-display-video-360-integration-edges.yml
+- type: Overlay
+  url: overlays/google-display-video-360-advertisers-api-overlay.yaml
+- type: CapabilityMap
+  url: capabilities/google-display-video-360-capability-edges.yml
+  name: Google Display & Video 360 Business Capability Map
+- type: Website
+  url: https://www.google.com/
+- type: Overlay
+  url: overlays/google-display-video-360-api-overlay.yaml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/google-display--video-360/overview
+- type: AgenticAccess
+  url: agentic-access/google-display-video-360-agentic-access.yml
+- type: VulnerabilityDisclosure
+  url: security/google-display-video-360-vulnerability-disclosure.yml
+- type: Security
+  url: https://g.co/vrp
+- type: DomainSecurity
+  url: security/google-display-video-360-domain-security.yml
+- type: Authentication
+  url: authentication/google-display-video-360-authentication.yml
+- type: OAuthScopes
+  url: scopes/google-display-video-360-scopes.yml
+- type: WellKnown
+  url: well-known/google-display-video-360-well-known.yml
+- type: SecurityTxt
+  url: well-known/google-display-video-360-security.txt
+- type: Packages
+  url: packages/google-display-video-360-packages.yml
+- type: SDKs
+  url: packages/google-display-video-360-packages.yml
+- type: Conventions
+  url: conventions/google-display-video-360-conventions.yml
+- type: ErrorCatalog
+  url: errors/google-display-video-360-problem-types.yml
+- type: Conformance
+  url: conformance/google-display-video-360-conformance.yml
+- type: Lifecycle
+  url: lifecycle/google-display-video-360-lifecycle.yml
+- type: Deprecation
+  url: https://developers.google.com/display-video/api/deprecations
+- type: ChangeLog
+  url: changelog/google-display-video-360-changelog.yml
+- type: ReleaseNotes
+  url: https://developers.google.com/display-video/api/release-notes
+- type: DataModel
+  url: data-model/google-display-video-360-data-model.yml
+- type: MCP
+  url: mcp/google-display-video-360-mcp.yml
+- type: Plans
+  url: plans/google-display-video-360-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/google-display-video-360-rate-limits.yml
+- type: FinOps
+  url: finops/google-display-video-360-finops.yml
+- type: Rules
+  url: rules/google-display-video-360-jsonschema-spectral-rules.yml
+- type: GitHubOrganization
+  url: https://github.com/googleads
+- type: Portal
+  url: https://developers.google.com/display-video
+- type: GettingStarted
+  url: https://developers.google.com/display-video/api/guides/getting-started/overview
+- type: Documentation
+  url: https://developers.google.com/display-video/api
+- type: APIReference
+  url: https://developers.google.com/display-video/api/reference/rest
+- type: Authentication
+  url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+- type: Blog
+  url: https://ads-developers.googleblog.com/search/label/display_video_360
+- type: Login
+  url: https://displayvideo.google.com/
+- type: Pricing
+  url: https://marketingplatform.google.com/about/display-video-360/
+- type: TermsOfService
+  url: https://developers.google.com/terms
+- type: PrivacyPolicy
+  url: https://policies.google.com/privacy
+- type: Support
+  url: https://developers.google.com/display-video/api/support
+- type: JSONLD
+  url: json-ld/json-ld.yml
+- type: UsageTerms
+  url: terms/google-display-video-360-terms-of-service.yml
+- type: Eligibility
+  url: eligibility/google-display-video-360-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/google-display-video-360-ai-preferences.yml
+
+apis:
+- aid: google-display-video-360:google-display-video-360-advertisers-api
+  name: Google Display & Video 360 Advertisers API
+  description: The Advertisers API from Google Display & Video 360 — 64 operation(s) for advertisers.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Advertisers
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-advertisers-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-combinedaudiences-api
+  name: Google Display & Video 360 Combined Audiences API
+  description: >-
+    The CombinedAudiences API from Google Display & Video 360 — 2 operation(s) for combinedaudiences.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Combined Audiences
+  tags_raw:
+  - CombinedAudiences
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-combinedaudiences-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-custombiddingalgorithms-api
+  name: Google Display & Video 360 Custom Bidding Algorithms API
+  description: >-
+    The CustomBiddingAlgorithms API from Google Display & Video 360 — 8 operation(s) for custombiddingalgorithms.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - CustomBiddingAlgorithms
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-custombiddingalgorithms-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-customlists-api
+  name: Google Display & Video 360 Custom Lists API
+  description: The CustomLists API from Google Display & Video 360 — 2 operation(s) for customlists.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Custom Lists
+  tags_raw:
+  - CustomLists
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-customlists-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-firstpartyandpartneraudiences-api
+  name: Google Display & Video 360 First Party And Partner Audiences API
+  description: >-
+    The FirstPartyAndPartnerAudiences API from Google Display & Video 360 — 2 operation(s) for firstpartyandpartneraudiences.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - FirstPartyAndPartnerAudiences
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-firstpartyandpartneraudiences-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-floodlightgroups-api
+  name: Google Display & Video 360 Floodlight Groups API
+  description: >-
+    The FloodlightGroups API from Google Display & Video 360 — 3 operation(s) for floodlightgroups.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - FloodlightGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-floodlightgroups-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-googleaudiences-api
+  name: Google Display & Video 360 Google Audiences API
+  description: >-
+    The GoogleAudiences API from Google Display & Video 360 — 2 operation(s) for googleaudiences.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - GoogleAudiences
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-googleaudiences-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-guaranteedorders-api
+  name: Google Display & Video 360 Guaranteed Orders API
+  description: >-
+    The GuaranteedOrders API from Google Display & Video 360 — 3 operation(s) for guaranteedorders.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - GuaranteedOrders
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-guaranteedorders-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-inventorysourcegroups-api
+  name: Google Display & Video 360 Inventory Source Groups API
+  description: >-
+    The InventorySourceGroups API from Google Display & Video 360 — 5 operation(s) for inventorysourcegroups.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - InventorySourceGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-inventorysourcegroups-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-lookalikeaudiences-api
+  name: Google Display & Video 360 Lookalike Audiences API
+  description: >-
+    The LookalikeAudiences API from Google Display & Video 360 — 2 operation(s) for lookalikeaudiences.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Lookalike Audiences
+  tags_raw:
+  - LookalikeAudiences
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-lookalikeaudiences-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-media-api
+  name: Google Display & Video 360 Media API
+  description: The Media API from Google Display & Video 360 — 2 operation(s) for media.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Media
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-media-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-partners-api
+  name: Google Display & Video 360 Partners API
+  description: The Partners API from Google Display & Video 360 — 13 operation(s) for partners.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Partners
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-partners-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-queries-api
+  name: Google Display & Video 360 Queries API
+  description: The Queries API from Google Display & Video 360 — 5 operation(s) for queries.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://doubleclickbidmanager.googleapis.com
+  tags:
+  - Query
+  tags_raw:
+  - Queries
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-queries-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-sdfdownloadtasks-api
+  name: Google Display & Video 360 Sdfdownloadtasks API
+  description: >-
+    The Sdfdownloadtasks API from Google Display & Video 360 — 2 operation(s) for sdfdownloadtasks.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Sdfdownloadtasks
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-sdfdownloadtasks-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-sdfuploadtasks-api
+  name: Google Display & Video 360 Sdfuploadtasks API
+  description: >-
+    The Sdfuploadtasks API from Google Display & Video 360 — 1 operation(s) for sdfuploadtasks.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - Sdfuploadtasks
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-sdfuploadtasks-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-targetingtypes-api
+  name: Google Display & Video 360 Targeting Types API
+  description: >-
+    The TargetingTypes API from Google Display & Video 360 — 3 operation(s) for targetingtypes.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - TargetingTypes
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-targetingtypes-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+- aid: google-display-video-360:google-display-video-360-users-api
+  name: Google Display & Video 360 Users API
+  description: The Users API from Google Display & Video 360 — 3 operation(s) for users.
+  humanURL: https://developers.google.com/display-video/api/guides/getting-started/overview
+  baseURL: https://displayvideo.googleapis.com
+  tags:
+  - User
+  tags_raw:
+  - Users
+  properties:
+  - type: OpenAPI
+    url: openapi/google-display-video-360-users-api-openapi.yml
+  - type: Documentation
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Authentication
+    url: https://developers.google.com/display-video/api/guides/how-tos/authorizing
+  - type: GettingStarted
+    url: https://developers.google.com/display-video/api/guides/getting-started/overview
+  - type: JSONLD
+    url: json-ld/json-ld.yml
+  - type: APIReference
+    url: https://developers.google.com/display-video/api/reference/rest
+  - type: Documentation
+    url: https://developers.google.com/display-video/api
+  - type: JSONSchema
+    url: json-schema/json-schema.yml
+x-enrichment:
+  date: '2026-11-12'
+  status: enriched
+  artifacts_added: 0
+  pass: local-v6
+
+x-coverage:
+  state: covered
+  reason: machine-readable-contract-harvested
+  detail: Google publishes a first-party API Discovery Document for Display & Video 360 at
+    displayvideo.googleapis.com/$discovery/rest?version=v4 (HTTP 200, revision 20260813, 179
+    methods, 414 schemas); it was harvested verbatim and converted to OpenAPI 3.1.0, replacing a
+    5-operation scaffold.
+  evidence:
+  - url: https://displayvideo.googleapis.com/$discovery/rest?version=v4
+    status: 200
+  - url: https://developers.google.com/display-video/api/limits
+    status: 200
+  - url: https://developers.google.com/display-video/api/deprecations
+    status: 200
+  checked: '2026-08-13'
+
+x-pointer-notes:
+  StatusPage: Removed 2026-08-13. The previous pointer named https://status.cloud.google.com/,
+    the Google Cloud Platform dashboard, which does not list displayvideo.googleapis.com — DV360
+    is a Google Marketing Platform service. The only DV360-shaped candidate,
+    developers.google.com/display-video/api/support/api-issues, was fetched (HTTP 200) and is a
+    support-routing page with no incidents, dates or status indicators. Google publishes no
+    status page for this API. Recorded as absent in
+    lifecycle/google-display-video-360-lifecycle.yml rather than credited to a page that does
+    not do the job.
+  MCPServer: Deliberately NOT emitted. mcp/google-display-video-360-mcp.yml is a derived
+    candidate tool list with deployment.mode = none — Google ships no Model Context Protocol
+    server for Display & Video 360 (probed displayvideo.googleapis.com/mcp, HTTP 404; every
+    DV360 MCP server on the market is third-party). An MCPServer pointer would assert an agent
+    surface the provider does not operate. The artifact is wired as type MCP so it stays
+    discoverable without claiming a deployed server.
+  Idempotency: Deliberately NOT emitted. The Display & Video 360 API documents no idempotency
+    key, request token or dedupe header, and none appears in the Discovery Document. See the
+    idempotency block in conventions/google-display-video-360-conventions.yml.
+  Compliance: Deliberately NOT emitted. Google's Marketing Platform ISO 27001 scope names seven
+    products and Display & Video 360 is not among them; no DV360-scoped SOC or ISO certification
+    was found. See conformance/google-display-video-360-conformance.yml.
+  Authentication: The previous docs pointer, /display-video/api/guides/authentication, returned
+    404 on 2026-08-13 and was corrected to the live guide at
+    /display-video/api/guides/how-tos/authorizing.
+
+x-parent: google
+
+x-relationship: product
